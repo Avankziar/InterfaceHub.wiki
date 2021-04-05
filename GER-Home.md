@@ -25,26 +25,67 @@ Momentane bereit gestellte Interface sind:
 # Installation
 ## Provider
 Als Anbieter muss man etwas mehr machen als der Abnehmer.
-zuerst muss man in der Main Klasse wie bei Vault dies regestrieren.
+Bevor man in der Main Klasse es registriert, fügt man seinem Plugin als BuildPath IFH hinzu.
+Danach erstellt man eine neue Klasse. In dem Beispiel ist es die PlayerTimesAPI.class.
+
 ```
+public class PlayerTimesAPI implements PlayerTimes
+{
+
+}
+```
+
+Dies wird dann einen Fehler anmerken, dass man die Methoden implementieren soll. Das machen wir auch und füllen bei Zeiten diese Methoden mit dem eigenen Code aus.
+Danach registriert man diese Klasse in der Main.
+
+```
+private static PlayerTimesAPI ptapi;
+
 public void onEnable()
 {
-setupPlayerTimes();
+    setupPlayerTimes();
 {
 
 private void setupPlayerTimes()
 {      
-        if (plugin.getServer().getPluginManager().isPluginEnabled("InterfaceHub")) 
-		{
-			ptapi = new PlayerTimesAPI(this);
-            plugin.getServer().getServicesManager().register(
-            		main.java.me.avankziar.interfacehub.spigot.interfaces.PlayerTimes.class,
-            		ptapi,
-            		this,
-                    ServicePriority.Normal);
-            return;
-                }
+    if (plugin.getServer().getPluginManager().isPluginEnabled("InterfaceHub")) 
+    {
+	 ptapi = new PlayerTimesAPI(this);
+         plugin.getServer().getServicesManager().register(
+            main.java.me.avankziar.interfacehub.spigot.interfaces.PlayerTimes.class,
+            ptapi,
+            this,
+            ServicePriority.Normal);
+         return;
+     }
 }
 ```
 
+Und das war es auch. **Jedoch vergesst nicht InterfaceHub als Depend oder SoftDepend in eurer plugin.yml hinzuzufügen!**
+
 ## Consumer
+Als Abnehmer ist es etwas einfacher.
+In der Main Klasse erstellen wir uns eine Variable.
+```
+public class YourPlugin extends JavaPlugin
+{
+  private static PlayerTimes playerTimes = null;
+
+  public void onEnable()
+  {
+      setupPlayerTimes();
+  }
+
+  private void setupPlayerTimes() 
+  {
+      if (Bukkit.getPluginManager().getPlugin("InterfaceHub") == null) 
+      {
+          return false;
+      }
+      RegisteredServiceProvider<main.java.me.avankziar.interfacehub.spigot.interfaces.PlayerTimes.class> rsp = 
+                getServer().getServicesManager().getRegistration(Permission.class);
+      playerTimes = rsp.getProvider();
+      return;
+  }
+}
+```
