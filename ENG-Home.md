@@ -66,7 +66,7 @@ private void setupPlayerTimes()
 }
 ```
 
-And that was it. **But don't forget to add InterfaceHub as Depend or SoftDepend in your plugin.yml!
+And that was it. **But don't forget to add InterfaceHub as Depend or SoftDepend in your plugin.yml!**
 
 ## Consumer
 As a consumer it is a bit easier.
