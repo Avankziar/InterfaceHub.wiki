@@ -31,7 +31,12 @@ Danach erstellt man eine neue Klasse. In dem Beispiel ist es die PlayerTimesAPI.
 ```
 public class PlayerTimesAPI implements PlayerTimes
 {
+    private YourPlugin plugin;
 
+    public PlayerTimesAPI(YourPlugin plugin)
+    {
+        this.plugin = plugin;
+    }
 }
 ```
 
@@ -69,7 +74,7 @@ In der Main Klasse erstellen wir uns eine Variable.
 ```
 public class YourPlugin extends JavaPlugin
 {
-  private static PlayerTimes playerTimes = null;
+  private PlayerTimes playerTimes = null;
 
   public void onEnable()
   {
@@ -87,5 +92,12 @@ public class YourPlugin extends JavaPlugin
       playerTimes = rsp.getProvider();
       return;
   }
+
+  public PlayerTimes getPlayerTimes()
+  {
+      return playerTimes;
+  }
 }
 ```
+
+Und dass war es. Nun kann man über die Instanze der MainKlasse die Methode getPlayerTimes() aufrufen und hat dadurch Zugriff auf alle Methoden.
