@@ -5,9 +5,11 @@ The idea remains the same in the core. A generallized interface is provided for 
 
 At the moment the number of provided interfaces of IFH is still very manageable, but many topics should find their place here.
 
+Explanations in English can be found in the respective interfaces.
+
 # Features
 Currently provided interfaces are:
-* PlayerTimes, everything that has to do with player times (total, active and inactive).
+* [PlayerTimes](https://github.com/Avankziar/InterfaceHub/blob/main/src/main/java/me/avankziar/interfacehub/spigot/interfaces/PlayerTimes.java), everything related to player times (total, active and inactive).
 
 # Future Features
 * The old system of Vault
