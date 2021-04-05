@@ -5,9 +5,11 @@ Dabei bleibt die Idee im Kern gleich. Es wird pro Themengebiet ein generallisier
 
 Momentan sind die Anzahl der bereit gestellen Interfaces von IFH noch sehr überschaubar, jedoch sollen viele Themengebiete hier ihren Platz finden.
 
+Erklärungen in Englisch sind in den jeweiligen Interfaces nachzulesen.
+
 # Features
 Momentane bereit gestellte Interface sind:
-* PlayerTimes, alles was mit Spielerzeiten(gesamte, aktiv und inaktiv) zu tun hat.
+* [PlayerTimes](https://github.com/Avankziar/InterfaceHub/blob/main/src/main/java/me/avankziar/interfacehub/spigot/interfaces/PlayerTimes.java), alles was mit Spielerzeiten(gesamte, aktiv und inaktiv) zu tun hat.
 
 # Future Features
 * Die alten System von Vault
