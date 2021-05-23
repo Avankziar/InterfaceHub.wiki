@@ -10,6 +10,7 @@ Erklärungen in Englisch sind in den jeweiligen Interfaces nachzulesen.
 # Features
 Momentane bereit gestellte Interface sind:
 * [PlayerTimes](https://github.com/Avankziar/InterfaceHub/blob/main/src/main/java/me/avankziar/interfacehub/spigot/interfaces/PlayerTimes.java), alles was mit Spielerzeiten(gesamte, aktiv und inaktiv) zu tun hat.
+* [MessageToBungee](https://github.com/Avankziar/InterfaceHub/blob/main/src/main/java/me/avankziar/interfacehub/spigot/interfaces/MessageToBungee.java), um Spieler Bungeecord übergreifend eine Nachricht zu senden.
 
 # Future Features
 * Die alten System von Vault
