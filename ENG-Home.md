@@ -1,5 +1,5 @@
 # Description
-InterfaceHub (IFH for short) spins the idea of the well-known Minecraft plugin **Vault** further. Where Vault does not refer to permission, chat and economy, IFH would like to spread to the most diverse topics of the current Minecraft plugins.
+InterfaceHub (IFH for short) spins the idea of the well-known Minecraft plugin **Vault** further. Where Vault only refer to permission, chat and economy, IFH would like to spread to the most diverse topics of the current Minecraft plugins.
 
 The idea remains the same in the core. A generallized interface is provided for each topic, which is implemented by the provider and the buyer. The provider fills the methods with his own code, which can all be accessed by the buyers.
 
