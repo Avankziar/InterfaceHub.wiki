@@ -94,6 +94,10 @@ public class YourPlugin extends JavaPlugin
       RegisteredServiceProvider<main.java.me.avankziar.interfacehub.spigot.interfaces.PlayerTimes.class> rsp = 
                 getServer().getServicesManager().getRegistration(PlayerTimes.class);
       playerTimes = rsp.getProvider();
+      if(playerTimes == null)
+      {
+          return false;
+      }
       return true;
   }
 
