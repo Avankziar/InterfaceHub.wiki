@@ -74,6 +74,7 @@ Und das war es auch. **Jedoch vergesst nicht InterfaceHub als Depend oder SoftDe
 ## Consumer
 Als Abnehmer ist es etwas einfacher.
 In der Main Klasse erstellen wir uns eine Variable.
+Dies ist ein Beispiel für das Interface **PlayerTimes**.
 ```
 public class YourPlugin extends JavaPlugin
 {
@@ -84,16 +85,16 @@ public class YourPlugin extends JavaPlugin
       setupPlayerTimes();
   }
 
-  private void setupPlayerTimes() 
+  private boolean setupPlayerTimes() 
   {
       if (Bukkit.getPluginManager().getPlugin("InterfaceHub") == null) 
       {
           return false;
       }
       RegisteredServiceProvider<main.java.me.avankziar.interfacehub.spigot.interfaces.PlayerTimes.class> rsp = 
-                getServer().getServicesManager().getRegistration(Permission.class);
+                getServer().getServicesManager().getRegistration(PlayerTimes.class);
       playerTimes = rsp.getProvider();
-      return;
+      return true;
   }
 
   public PlayerTimes getPlayerTimes()
