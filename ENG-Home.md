@@ -83,16 +83,20 @@ public class YourPlugin extends JavaPlugin
       setupPlayerTimes();
   }
 
-  private void setupPlayerTimes() 
+  private boolean setupPlayerTimes() 
   {
       if (Bukkit.getPluginManager().getPlugin("InterfaceHub") == null) 
       {
           return false;
       }
       RegisteredServiceProvider<main.java.me.avankziar.interfacehub.spigot.interfaces.PlayerTimes.class> rsp = 
-                getServer().getServicesManager().getRegistration(Permission.class);
+                getServer().getServicesManager().getRegistration(PlayerTimes.class);
       playerTimes = rsp.getProvider();
-      return;
+      if(playerTimes == null)
+      {
+          return false;
+      }
+      return true;
   }
 
   public PlayerTimes getPlayerTimes()
