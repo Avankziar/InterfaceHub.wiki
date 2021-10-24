@@ -109,7 +109,7 @@ public class YourPlugin extends JavaPlugin
 }
 ```
 
-Falls das zu Verfügung stellende Plugin erst nach eurem geladen wird, kann man das auch in einer RunMethode aufrufen, damit es nicht :
+Falls das zu Verfügung stellende Plugin erst nach eurem geladen wird, kann man das auch in einer RunMethode aufrufen, damit es nicht null zurück gibt:
 ```
 private void setupPlayerTimes() 
 {
