@@ -11,7 +11,7 @@ Dazu nutzen wir die implementierte Hilfe von IFH, die ChatApi
 public ArrayList<ArrayList<BaseComponent>> aArrayListBaseComponent()
 {
 	TextComponent tc1 = ChatApi.apiChat("&dYour message ... ",
-			ClickEvent.Action.SUGGEST_COMMAND, "Your Clicktext",
+			ClickEvent.Action.SUGGEST_COMMAND, "Text which comes in your ChatLine(Ingame)",
 			HoverEvent.Action.SHOW_TEXT, "Your HoverText with &cColor!~!~&aLine2");
 	TextComponent tc2 = ChatApi.hoverEvent("with &dColor!",
 			HoverEvent.Action.SHOW_TEXT, "Your HoverText with &cColor!~!~&aLine2");
@@ -19,7 +19,7 @@ public ArrayList<ArrayList<BaseComponent>> aArrayListBaseComponent()
 	list.add(tc1);
 	list.add(tc2);
 	TextComponent tc3 = ChatApi.apiChat("&dYour second message ... ",
-			ClickEvent.Action.SUGGEST_COMMAND, "Your Clicktext",
+			ClickEvent.Action.RUN_COMMAND, "Text which comes in your ChatLine(Ingame)",
 			HoverEvent.Action.SHOW_TEXT, "Your HoverText with &cColor!~!~&aLine2");
 	TextComponent tc4 = ChatApi.hoverEvent("with &dColor!",
 			HoverEvent.Action.SHOW_TEXT, "Your HoverText with &cColor!~!~&aLine2");
@@ -34,3 +34,4 @@ public ArrayList<ArrayList<BaseComponent>> aArrayListBaseComponent()
 ```
 
 Somit haben wir eine mehrfache Nachricht herausgegeben mit Hover und ClickEvents.
+Damit habt man pro Nachricht 2 Click und HoverEvents. Natürlich kann man mehrere Event in eine Nachricht bauen. Einfach den oben gezeigten Code, mehrfach anhängen und in die Listen eintragen.
