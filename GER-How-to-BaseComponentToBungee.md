@@ -28,6 +28,8 @@ public ArrayList<ArrayList<BaseComponent>> aArrayListBaseComponent()
 	listInList.add(list);
 	listInList.add(list2);
 	return listInList;
+        //The First Message is: &dYour message ... with &dColor!
+	//The Second Message is: &dYour second message ... with &dColor!
 }
 ```
 
