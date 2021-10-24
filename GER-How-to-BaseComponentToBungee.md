@@ -8,7 +8,7 @@ InterfaceHub definiert EINE Nachricht als `ArrayList<BaseComponent>`, bedeutet e
 Man definiert bspw. 2 TextComponents mit ClickEvent und HoverEvent.
 Dazu nutzen wir die implementierte Hilfe von IFH, die ChatApi
 ```
-public ArrayList<ArrayList<BaseComponent>> aArrayListBaseComponent()
+public void sendAArrayListBaseComponent()
 {
 	TextComponent tc1 = ChatApi.apiChat("&dYour message ... ",
 			ClickEvent.Action.SUGGEST_COMMAND, "Text which comes in your ChatLine(Ingame)",
@@ -29,7 +29,7 @@ public ArrayList<ArrayList<BaseComponent>> aArrayListBaseComponent()
 	ArrayList<ArrayList<BaseComponent>> listInList = new ArrayList<>();
 	listInList.add(list);
 	listInList.add(list2);
-	return listInList;
+	plugin.getBaseComponentToBungee().sendMessage(listInList); //getBaseComponentToBungee() is your IFH provider class.
         //The First Message is: &dYour message ... with &dColor!
 	//The Second Message is: &dYour second message ... with &dColor!
 }
