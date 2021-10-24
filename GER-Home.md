@@ -108,4 +108,36 @@ public class YourPlugin extends JavaPlugin
 }
 ```
 
+Falls das zu Verfügung stellende Plugin erst nach eurem geladen wird, kann man das auch in einer RunMethode aufrufen, damit es nicht:
+```
+private void setupPlayerTimes() 
+{
+        if (Bukkit.getPluginManager().getPlugin("InterfaceHub") == null) 
+        {
+            return;
+        }
+        new BukkitRunnable()
+	{
+        	int i = 0;
+		@Override
+		public void run()
+		{
+		    if(i == 20)
+		    {
+			cancel();
+			return;
+		    }
+		    RegisteredServiceProvider<main.java.me.avankziar.interfacehub.spigot.interfaces.PlayerTimes.class> rsp = 
+                             getServer().getServicesManager().getRegistration(PlayerTimes.class);
+		    if (rsp == null) 
+		    {
+		        return;
+		    }
+		    eco = rsp.getProvider();
+		    cancel();
+		}
+	}.runTaskTimer(plugin, 20L, 20*2);
+}
+```
+
 Und dass war es. Nun kann man über die Instanze der MainKlasse die Methode getPlayerTimes() aufrufen und hat dadurch Zugriff auf alle Methoden.
