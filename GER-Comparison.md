@@ -16,7 +16,7 @@ Die Ironie ist, als IFH fast vor der Veröffentlichung stand (März 2022), habe 
 |Wille zur Änderung|🟢|🟢|🔴|Genau wie Treasury, wird IFH seinen Code soweit es geht aktuell halten, anderes wie Vault, dass seit etwa 7 Jahren keine großen Änderungen gemacht hat.|
 |Non-Bloated APIs|🟡|🟢|🟢|Da IFH Absicht scheinbar etwas weiter als Treasury und viel weiter als Vault geht, ist dies nur normal, dass man Dinge hat, die man für spezielle Plugins nicht braucht.|
 |Adaption von UUIDs|🟢|🟢|🟠|Anders als Vault, welcher OfflinePlayer Object nutzt, nutzt IFH auch UUIDs.|
-|Nicht-Spieler accounts|🟢|🟡|🟠|Accounts sind nichts an Spieler gebunden, wie in Vault. Dazu ist das Bankensystem von Vault nur mit einem Owner versehen. Was nicht für eine gute Implementation ist. Dazu ermöglich IFH aber noch Server und NPC Accounts jedlicher Art.|
+|Nicht-Spieler accounts|🟢|🟢|🟠|Accounts sind nichts an Spieler gebunden, wie in Vault. Dazu ist das Bankensystem von Vault nur mit einem Owner versehen. Was nicht für eine gute Implementation ist. Dazu ermöglich IFH aber noch Server und NPC Accounts jedlicher Art.|
 |Multi-Währungen|🟢|🟢|🔴|Vault unterstützt dies nicht. Treasury schon.|
 |Code Qualtität|🟠|🟢|🟠|Ich gebe zu, ich bin nicht der Beste in Sachen Coding. Alles selbst beigebracht somit habe ich auch die "Commen Sense" nicht wirklich verinnerlicht. ;)|
 |Multi-world|🟡|🟡|🟡|IFH unterstützt Multi-World nicht ganz, eher indirekt durch das "Laden" von Währungen im eigentlichen EconomyPlugin.|
