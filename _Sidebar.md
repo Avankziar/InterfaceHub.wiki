@@ -8,4 +8,4 @@ Integration/Installation<br>
 * Provider *Bungee* [[ENG|ENG-Interface-Integration#Provider-Bungeecord]] [[GER|GER-Interface-Integration#Provider-Bungeecord]]<br>
 * Consumer *Bungee* [[ENG|ENG-Interface-Integration#Consumer-Bungeecord]] [[GER|GER-Interface-Integration#Consumer-Bungeecord]]<br>
 
-Comparison between Vault and more [[ENG|ENG-Comparison]] [[GER|GER-Comparison]]
+Comparison (IFH, Vault and more) [[ENG|ENG-Comparison]] [[GER|GER-Comparison]]
