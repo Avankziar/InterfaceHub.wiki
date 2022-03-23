@@ -1,0 +1,16 @@
+Momentane bereit gestellte Interface sind folgende.
+# Bungeecord
+* [Economy](https://github.com/Avankziar/InterfaceHub/blob/main/src/main/java/me/avankziar/ifh/bungee/economy/Economy.java) Ein Wirtschaftssystem. Dies ist jedoch die Bungeecord-Ebene! Für die Unterschiede zwischen diesem Wirtschaftsystem schaue [[hier|GER-Comparison#economy]]. **Plugins**, welche dies integriert haben: AdvancedEconomyPlus, 
+
+# General
+* [ChatEditor](https://github.com/Avankziar/InterfaceHub/blob/main/src/main/java/me/avankziar/ifh/general/chat/ChatEditor.java), um Spieler auf eine Liste zu setzten, die gerade den Chat als EingabeEditor nutzen. (Somit sollen Sie nicht im normalen Chat schreiben). **Plugins**, welche dies integriert haben: SimpleChatChannels, 
+* [PlayerTimes](https://github.com/Avankziar/InterfaceHub/blob/main/src/main/java/me/avankziar/ifh/general/interfaces/PlayerTimes.java), alles was mit Spielerzeiten(gesamte, aktiv und inaktiv) zu tun hat. **Plugins**, welche dies integriert haben: AfkRecord,
+* [UUIDFetcher](https://github.com/Avankziar/InterfaceHub/blob/main/src/main/java/me/avankziar/ifh/general/interfaces/UUIDFetcher.java), holt UUIDs oder Spielernamen direkt von Mojang auf deren Webseite. Eine Art Offline-UUID Support, selbst wenn der Spieler noch nie auf dem Server war. ACHTUNG! Mojang sperrt IPs, wenn mehr als ca. 600 Zugriffe innerhalb der letzten 10 Minuten erfolgte. (Daher hat das Interface auch eine Methode zum checken, wieviele es waren. **Plugins**, welche dies integriert haben: Keines, sei der Erste^^
+
+# Spigot
+* [BaseComponentToBungee](https://github.com/Avankziar/InterfaceHub/blob/main/src/main/java/me/avankziar/interfacehub/spigot/interfaces/BaseComponentToBungee.java), um Spieler BungeeCord übergreifende Click- und Hover Nachrichten zu senden. [Tutorial](https://github.com/Avankziar/InterfaceHub/wiki/GER-How-to-BaseComponentToBungee). **Plugins**, welche dies integriert haben: SimpleChatChannels, 
+* [Economy](https://github.com/Avankziar/InterfaceHub/blob/main/src/main/java/me/avankziar/ifh/spigot/economy/Economy.java) Ein Wirtschaftssystem. Dies ist die Spigot-Ebene! Für die Unterschiede zwischen diesem Wirtschaftsystem schaue [[hier|GER-Comparison#economy]]. **Plugins**, welche dies integriert haben: AdvancedEconomyPlus, 
+* [MessageToBungee](https://github.com/Avankziar/InterfaceHub/blob/main/src/main/java/me/avankziar/interfacehub/spigot/interfaces/MessageToBungee.java), um Spieler Bungeecord übergreifend eine "normale" Nachricht zu senden. **Plugins**, welche dies integriert haben: SimpleChatChannels, 
+* [StorageSystem](https://github.com/Avankziar/InterfaceHub/blob/main/src/main/java/me/avankziar/ifh/spigot/interfaces/StorageSystem.java), ein System erdacht für AdvancesStoreHouse, auf andere natürlich übertragbar. **Plugins**, welche dies integriert haben: AdvancedStoreHouse(WIP),
+* [Teleport](https://github.com/Avankziar/InterfaceHub/blob/main/src/main/java/me/avankziar/ifh/spigot/teleport/Teleport.java), für Teleports über den Proxy hinweg. **Plugins**, welche dies integriert haben: BungeeTeleportManager,
+* [Vanish](https://github.com/Avankziar/InterfaceHub/blob/main/src/main/java/me/avankziar/ifh/spigot/interfaces/Vanish.java), um Spieler *unsichtbar* zu machen. **Plugins**, welche dies integriert haben: Keines, sei der Erste^^
