@@ -4,6 +4,7 @@ Die Ironie ist, als IFH fast vor der Veröffentlichung stand (März 2022), habe 
 `🟢 = hervorstechend`, `🟡 = befriedigend`, `🟠 = limitiert`, `🔴 = sehr limitiert`
 
 ||IFH|Treasury|Vault|Erklärung|
+|-----|-----|-----|-----|-----|
 |Adoption|🟠|🔴|🟢|Vault ist schon sehr lange vorhanden und hat vorallem mit dem Economysystem damals den Grundstein der Economykommunikation gelegt. Als Entwickler von IFH, ist dies auch schon in mehreren System von mir selbst verbaut und wird noch weiter ausgebaut.|
 |Dokumentation<br>(Wiki & javadocs)|🟠|🟢|🟡|IFH ist an vielen Stellen noch nicht ausreichend erklärt und dokumentier, doch das soll sich ändern.|
 |Einfachheit in der Nutzung|🟠|🟡|🟢|IFH ist wegen der noch nicht vollständigen Dokumentation, noch nicht so einfach. Während Treasury bzw. Vault besser zu nutzen sind.|
