@@ -3,7 +3,7 @@ Da die Integration jedes Interfaces verschieden und doch immer gleich ist, folgt
 # Provider
 Der Provider, ist der eigentliche *zur Verfügung* stellende, also das Plugin, welches bspw. den Teleport über Server für alle anderen Plugins durchführt.<br>
 Um als Provider etwas zu Verfügung zu stellen, geht man wie folgt vor:
-`
+```
 private TeleportProvider tpprovider; //Die eigene Klasse, wo die Integration stattfindet.
 
 public void onEnable() //Die Startmethode in der Mainklasse
@@ -30,4 +30,4 @@ private void setupIFHProvider() //Die Integrationmethode, damit können alle Plu
     ServicePriority.Normal);
     log.info(pluginName + " detected InterfaceHub >>> Teleport.class is provided!");
 }
-`
+```
