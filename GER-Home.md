@@ -19,3 +19,5 @@ Erklärungen in Englisch sind in den jeweiligen Interfaces nachzulesen.
 * Jobs
 * Pets
 * Vote
+* und vieles mehr!
+* Du hast eine Idee zu einem Interface für IFH? Schreib mir (Github, Discord Avankziar#7545).
