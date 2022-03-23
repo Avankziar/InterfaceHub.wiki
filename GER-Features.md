@@ -1,3 +1,5 @@
+**Du hast eine Idee für ein generalisiertes Interface für deine Art von Plugin? Zögere nicht und schreib mir!** (Github here, Discord Avankziar#7545) Wir können bestimmt was finden um es zu integrieren.
+
 Momentane bereit gestellte Interface sind folgende.
 # Bungeecord
 * [Economy](https://github.com/Avankziar/InterfaceHub/blob/main/src/main/java/me/avankziar/ifh/bungee/economy/Economy.java) Ein Wirtschaftssystem. Dies ist jedoch die Bungeecord-Ebene! Für die Unterschiede zwischen diesem Wirtschaftsystem schaue [[hier|GER-Comparison#economy]]. **Plugins**, welche dies integriert haben: AdvancedEconomyPlus, 
