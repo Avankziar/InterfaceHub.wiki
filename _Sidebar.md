@@ -3,8 +3,8 @@ Home [[ENG|ENG-Home]] [[GER|GER-Home]]<br>
 * Future Feature [[ENG|ENG-Home#future-features]] [[GER|GER-Home#future-features]]
 
 Integration/Installation<br>
-Provider **Spigot** [[ENG|ENG-Interface-Integration#Provider-Spigot]] [[GER|GER-Interface-Integration#Provider-Spigot]]<br>
-Consumer **Spigot** [[ENG|ENG-Interface-Integration#Consumer-Spigot]] [[GER|GER-Interface-Integration#Consumer-Spigot]]<br>
-Provider *Bungee* [[ENG|ENG-Interface-Integration#Provider-Bungeecord]] [[GER|GER-Interface-Integration#Provider-Bungeecord]]<br>
-Consumer *Bungee* [[ENG|ENG-Interface-Integration#Consumer-Bungeecord]] [[GER|GER-Interface-Integration#Consumer-Bungeecord]]<br>
+* Provider **Spigot** [[ENG|ENG-Interface-Integration#Provider-Spigot]] [[GER|GER-Interface-Integration#Provider-Spigot]]<br>
+* Consumer **Spigot** [[ENG|ENG-Interface-Integration#Consumer-Spigot]] [[GER|GER-Interface-Integration#Consumer-Spigot]]<br>
+* Provider *Bungee* [[ENG|ENG-Interface-Integration#Provider-Bungeecord]] [[GER|GER-Interface-Integration#Provider-Bungeecord]]<br>
+* Consumer *Bungee* [[ENG|ENG-Interface-Integration#Consumer-Bungeecord]] [[GER|GER-Interface-Integration#Consumer-Bungeecord]]<br>
 
