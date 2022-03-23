@@ -18,7 +18,7 @@ Die Ironie ist, als IFH fast vor der Veröffentlichung stand (März 2022), habe 
 |Adaption von UUIDs|🟢|🟢|🟠|Anders als Vault, welcher OfflinePlayer Object nutzt, nutzt IFH auch UUIDs.|
 |Nicht-Spieler accounts|🟢|🟢|🟠|Accounts sind nichts an Spieler gebunden, wie in Vault. Dazu ist das Bankensystem von Vault nur mit einem Owner versehen. Was nicht für eine gute Implementation ist. Dazu ermöglich IFH aber noch Server und NPC Accounts jedlicher Art.|
 |Multi-Währungen|🟢|🟢|🔴|Vault unterstützt dies nicht. Treasury schon.|
-|Code Qualtität|🟠|🟢|🟠|Ich gebe zu, ich bin nicht der Beste in Sachen Coding. Alles selbst beigebracht somit habe ich auch die "Commen Sense" nicht wirklich verinnerlicht. ;)|
+|Code Qualtität|🟠|🟢|🟠|Ich gebe zu, ich bin nicht der Beste in Sachen Coding. Alles selbst beigebracht somit habe ich auch die "Common Sense" nicht wirklich verinnerlicht. ;)|
 |Multi-world|🟡|🟡|🟡|IFH unterstützt Multi-World nicht ganz, eher indirekt durch das "Laden" von Währungen im eigentlichen EconomyPlugin.|
 |EconomyResponse|🟢|🟢|🟠|Bei IFH ist die EconomyResponse auch in einer Separaten Klasse ausgelagert und bieten auch ein paar Dinge die Treasury nicht hat, wie die Transaktion zwischen zwei Accounts.|
 |Transaktion history|🟢|🟡|🔴|IFH stellt neben der Kategorie für die Abhebung, auch eine zusätzliche Nachricht bereit, um besser einzuordnen, was gemacht wurde.|
