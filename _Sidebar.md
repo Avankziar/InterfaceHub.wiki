@@ -1,5 +1,5 @@
 Home [[ENG|ENG-Home]] [[GER|GER-Home]]<br>
-* Feature [[ENG|ENG-Home#future-features]] [[GER|GER-Home#features]]
+* Feature [[ENG|ENG-Features]] [[GER|GER-Features]]
 * Future Feature [[ENG|ENG-Home#future-features]] [[GER|GER-Home#future-features]]
 
 Integration/Installation<br>
