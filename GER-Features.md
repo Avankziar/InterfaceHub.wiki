@@ -1,4 +1,4 @@
-**Du hast eine Idee für ein generalisiertes Interface für deine Art von Plugin? Zögere nicht und schreib mir!** (Github here, Discord Avankziar#7545) Wir können bestimmt was finden um es zu integrieren.
+**Du hast eine Idee für ein generalisiertes Interface für deine Art von Plugin? Zögere nicht und schreib mir!** (Github, Discord Avankziar#7545) Wir können bestimmt was finden um es zu integrieren.
 
 Momentane bereit gestellte Interface sind folgende.
 # Bungeecord
