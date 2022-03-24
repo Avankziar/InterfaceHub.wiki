@@ -1,22 +1,22 @@
-Da die Integration jedes Interfaces verschieden und doch immer gleich ist, folgt hier die Erklärung wie man dies bewerkstelligt.
-Dazu sei noch gesagt, IFH ermöglich neben der normalen Spigot (Und deren Forks[Paper, etc.]) Integration auch die Bungeecord (Und deren Forks[Waterfall etc.] Seite. Dort ist die Integration jedoch etwas anders. Mehr dazu unten. Um zu erkennen, welches Interface für welche Ebene der Server gedacht ist, sieht man an dem Packagenamen.
-* *main.java.me.avankziar.ifh.**spigot**.economy.Economy.class* ist bspw. die Spigot Integration für die Economy.
-* *main.java.me.avankziar.ifh.**bungee**.economy.Economy.class* ist dagegen die Bungeecord Integration für die Economy.
+Since the integration of each interface is different and yet always the same, here is the explanation of how to do it.
+In addition to the normal Spigot (and its forks [Paper, etc.]) integration, IFH also allows the Bungeecord (and its forks [Waterfall, etc.]) side. But there the integration is a bit different. More about this below. To recognize which interface is meant for which level of the server, you can see from the package name.
+*main.java.me.avankziar.ifh.spigot.economy.class* is for example the Spigot integration for the Economy.
+*main.java.me.avankziar.ifh.bungee.economy.Economy.class* is the bungee cord integration for the economy.
 
-Warum man diese Unterschiede macht, hat mit Ebenen, Spigot und Bungeecord, selbst zu tun. Ein simples Beispiel ist der Spieler an sich. Auf Spigot ist das der *Player*, während es auf Bungeecord es der *ProxiedPlayer* ist. Diese Unterschiede sorgen für diese Unterteilung.<br>
-Es gibt aber auch den Fall, dass es für Beide Ebenen in Ordung ist, es zu implementieren. Dies ist bspw.
-* *main.java.me.avankziar.ifh.**general**.economy.account.AccountType.class* ist bspw. eine Enumklasse. Es wird aber deswegen in beiden Economy Ebenen gebraucht, da es zu keinen Komplikationen führt.
+Why you make these differences has to do with layers, spigot and bungeecord, themselves. A simple example is the player itself. On Spigot it is the *Player*, while on Bungeecord it is the *ProxiedPlayer*. These differences make for this subdivision.<br>
+However, there is also the case that it is okay for both levels to implement it. This is for example.
+* *main.java.me.avankziar.ifh.**general**.economy.account.AccountType.class* is for example an enum class. But it is needed in both economy levels because it does not lead to any complications.
 
 # Provider (Spigot)
-Der Provider, ist der eigentliche *zur Verfügung* stellende, also das Plugin, welches bspw. den Teleport über Server für alle anderen Plugins durchführt.<br>
+The provider, is the actual *provider*, i.e. the plugin, which for example performs the teleport via server for all other plugins.
 Um als Provider etwas zu Verfügung zu stellen, geht man wie folgt vor:
 ```
 //Hier die Mainklasse
 import org.bukkit.plugin.ServicePriority;
 
-private EconomyProvider economyProvider; //Die eigene Klasse, wo die Integration stattfindet.
+private EconomyProvider economyProvider; //The own class, where the integration takes place.
 
-public void onEnable() //Die Startmethode in der Mainklasse
+public void onEnable() //The start method in the main class
 {
 	setupIFHProvider();
 }
@@ -26,7 +26,7 @@ public EconomyProvider getEconomy() //Gettermethode
     return economyProvider;
 }
 
-private void setupIFHProvider() //Die Integrationmethode, damit können alle Plugin später eure Plugin die Economy nutzen.
+private void setupIFHProvider() //The integration method, so that all plugin can later use your plugin the economy.
 {      
     if(!plugin.getServer().getPluginManager().isPluginEnabled("InterfaceHub")) 
     {
