@@ -1,7 +1,7 @@
 Since the integration of each interface is different and yet always the same, here is the explanation of how to do it.
 In addition to the normal Spigot (and its forks [Paper, etc.]) integration, IFH also allows the Bungeecord (and its forks [Waterfall, etc.]) side. But there the integration is a bit different. More about this below. To recognize which interface is meant for which level of the server, you can see from the package name.
-*main.java.me.avankziar.ifh.spigot.economy.class* is for example the Spigot integration for the Economy.
-*main.java.me.avankziar.ifh.bungee.economy.Economy.class* is the bungee cord integration for the economy.
+* *main.java.me.avankziar.ifh.**spigot**.economy.class* is for example the Spigot integration for the Economy.
+* *main.java.me.avankziar.ifh.**bungee**.economy.Economy.class* is the bungee cord integration for the economy.
 
 Why you make these differences has to do with layers, spigot and bungeecord, themselves. A simple example is the player itself. On Spigot it is the *Player*, while on Bungeecord it is the *ProxiedPlayer*. These differences make for this subdivision.<br>
 However, there is also the case that it is okay for both levels to implement it. This is for example.
