@@ -9,3 +9,6 @@ Integration/Installation<br>
 * Consumer *Bungee* [[ENG|ENG-Interface-Integration#Consumer-Bungeecord]] [[GER|GER-Interface-Integration#Consumer-Bungeecord]]<br>
 
 Comparison (IFH, Vault and more) [[ENG|ENG-Comparison]] [[GER|GER-Comparison]]
+
+Explanation for
+* Economy [[ENG|ENG-Explanation-for-Economy]] [[GER|GER-Explanation-for-Economy]]<br>
