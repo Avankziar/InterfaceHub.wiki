@@ -15,7 +15,7 @@ We assume that you want to use the economy as a consumer.<br>
 
 # AccountHandling
 ## How do I get an account?
-There are several ways to get an account as an object, all of which are in the [AccountHandling](https://github.com/Avankziar/InterfaceHub/blob/main/src/main/java/me/avankziar/ifh/spigot/economy /subinterfaces/AccountHandling.java) interface are stored.
+There are several ways to get an account as an object, all of which are in the [AccountHandling](https://github.com/Avankziar/InterfaceHub/blob/main/src/main/java/me/avankziar/ifh/spigot/economy/subinterfaces/AccountHandling.java) interface are stored.
 Here first the query whether the account exists. You have the following options:
 ```
 boolean existAccount(UUID uuid, String accountName);
