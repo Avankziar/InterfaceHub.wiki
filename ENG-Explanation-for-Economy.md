@@ -164,7 +164,7 @@ boolean useSIPrefix, boolean useSymbol, String thousandSeperator, String decimal
 ```
 With the methods, the first one is to be used if all other values ​​are left to the standard.<br>
 The two other methods allow a very precise definition of the output. The following are examples of the output with the values:
-```
+
 1 dollar = 100 cents
 1 Gold = 100 Silver = 10,000 Copper
 thousandSeperator = Seperation between Thousand (here ,)
@@ -195,4 +195,3 @@ F.e.:
 * <br><b>2,111,388 Copper</b> (gQ:<b>-2</b> | SI: <b>false</b> | dP: <b>0</b> | uS: <b>false</b>)
 * <br><b>2,111,388.0 Copper</b> (gQ:<b>-2</b> | SI: <b>false</b> | dP: <b>1</b> | uS: <b>false</b>)
 * <br><b>2.1M Copper</b> (gQ:<b>-2</b> | SI: <b>true</b> | dP: <b>1</b> | uS : <b>false</b>)
-```
