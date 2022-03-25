@@ -150,3 +150,49 @@ EconomyAction transaction(Account withdraw, Account deposit, double amount, doub
 Als letztens in der Methode verbleibt noch der `OrdererType` und der `String ordererUUIDOrPluginName`. Simpel erklärt handelt es sich um den Initiator oder Auftraggeber der Transaktion. Dort verbleiben 2 Möglichkeiten:
 * `OrdererType.PLAYER`, damit ist ein Spieler gemeint, somit sollte im folgenden String eine UUID angegeben werden.
 * `OrdererType.PLUGIN`, damit ist ein Plugin oder ähnliches gemeint. Bspw. hat ein Guildenplugin die Transaktion wegen eines Guildenbeitrags aufgegeben.
+
+# FormatOutput
+Mit dem FormatOutput, also der Ausgabe, ist die letztendliche Chatausgabe oder ähnliches gemeint. Anderes wie bei Vault ist ziemlich viel machbar. Die Methoden sind in der [Economy.class](https://github.com/Avankziar/InterfaceHub/blob/main/src/main/java/me/avankziar/ifh/spigot/economy/Economy.java) zu finden.
+```
+String format(double amount, @Nonnull EconomyCurrency economyCurrency);
+
+String format(double amount, @Nonnull EconomyCurrency economyCurrency, int gradationQuantity, int decimalPlaces, 
+			boolean useSIPrefix, boolean useSymbol);
+
+String format(double amount, @Nonnull EconomyCurrency economyCurrency, int gradationQuantity, int decimalPlaces, 
+			boolean useSIPrefix, boolean useSymbol, String thousandSeperator, String decimalSeperator);
+```
+Bei den Methoden ist die Ersten zu nutzen, wenn alle weitern Wert dem Standart überlassen werden.<br>
+Die zwei weitern Methoden erlauben dageben eine sehr genau Definierung der Ausgabe. Im folgenden sind Beispiele der Ausgabe mit den Werten zu sehen:
+```
+1 Dollar = 100 Cents
+1 Gold = 100 Silver = 10.000 Copper
+thousandSeperator = Seperation between Thousand (here ,)
+decimalSeperator = Decimalseperator (here .)
+k = kilo(thousand), M = Mega(Million), G = Giga(Billion) ... [should be configurable]
+gQ = gradationQuantity | SI = useSIPrefix | dP = decimalPlaces | uS = useSymbol
+F.e.: 
+* <br><b>1,820 $</b>                      (gQ: <b>0</b> | SI: <b>false</b> | dP: <b>0</b> | uS: <b>true</b>)
+* <br><b>1,820.1 $</b>                    (gQ: <b>0</b> | SI: <b>false</b> | dP: <b>1</b> | uS: <b>true</b>)
+* <br><b>1,820 $ 10 ¢</b>                 (gQ: <b>1</b> | SI: <b>false</b> | dP: <b>1</b> | uS: <b>true</b>)
+* <br><b>1,8201 ¢</b>                     (gQ:<b>-1</b> | SI: <b>false</b> | dP: <b>1</b> | uS: <b>true</b>)
+* <br><b>1,820 $ 10.0 ¢</b>               (gQ: <b>1</b> | SI: <b>false</b> | dP: <b>1</b> | uS: <b>true</b>)
+* <br><b>1,820 Dollars</b>                (gQ: <b>0</b> | SI: <b>false</b> | dP: <b>0</b> | uS: <b>false</b>)
+* <br><b>1,820.1 Dollars</b>              (gQ: <b>0</b> | SI: <b>false</b> | dP: <b>1</b> | uS: <b>false</b>)
+* <br><b>1,820 Dollars 10 Cents</b>       (gQ: <b>1</b> | SI: <b>false</b> | dP: <b>0</b> | uS: <b>false</b>)
+* <br><b>1,820 Dollars 10.0 Cents</b>     (gQ: <b>1</b> | SI: <b>false</b> | dP: <b>1</b> | uS: <b>false</b>)
+* <br><b>1.8k Dollars</b>                 (gQ: <b>1</b> | SI: <b>true</b>  | dP: <b>1</b> | uS: <b>false</b>)
+* <br> => Now for rpg like currency
+* <br><b>211 Au</b>                       (gQ: <b>0</b> | SI: <b>false</b> | dP: <b>0</b> | uS: <b>true</b>)
+* <br><b>211.13 Au</b>                    (gQ: <b>0</b> | SI: <b>false</b> | dP: <b>2</b> | uS: <b>true</b>)
+* <br><b>211 Au 13 Ag</b>                 (gQ: <b>1</b> | SI: <b>false</b> | dP: <b>0</b> | uS: <b>true</b>)
+* <br><b>211 Au 13 Ag 88 Cu</b>           (gQ: <b>2</b> | SI: <b>false</b> | dP: <b>0</b> | uS: <b>true</b>)
+* <br><b>211 Au 13 Ag 88.0 Cu</b>         (gQ: <b>2</b> | SI: <b>false</b> | dP: <b>1</b> | uS: <b>true</b>)
+* <br><b>211 Gold</b>                     (gQ: <b>0</b> | SI: <b>false</b> | dP: <b>0</b> | uS: <b>false</b>)
+* <br><b>211 Gold 13 Silver</b>           (gQ: <b>1</b> | SI: <b>false</b> | dP: <b>0</b> | uS: <b>false</b>)
+* <br><b>211 Gold 13 Silver 88 Copper</b> (gQ: <b>2</b> | SI: <b>false</b> | dP: <b>0</b> | uS: <b>false</b>)
+* <br><b>21,113 Silver 88 Copper</b>      (gQ:<b>-1</b> | SI: <b>false</b> | dP: <b>0</b> | uS: <b>false</b>)
+* <br><b>2,111,388 Copper</b>             (gQ:<b>-2</b> | SI: <b>false</b> | dP: <b>0</b> | uS: <b>false</b>)
+* <br><b>2,111,388.0 Copper</b>           (gQ:<b>-2</b> | SI: <b>false</b> | dP: <b>1</b> | uS: <b>false</b>)
+* <br><b>2.1M Copper</b>                  (gQ:<b>-2</b> | SI: <b>true</b>  | dP: <b>1</b> | uS: <b>false</b>)
+```
