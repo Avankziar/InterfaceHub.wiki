@@ -165,12 +165,12 @@ boolean useSIPrefix, boolean useSymbol, String thousandSeperator, String decimal
 With the methods, the first one is to be used if all other values ​​are left to the standard.<br>
 The two other methods allow a very precise definition of the output. The following are examples of the output with the values:
 
-1 dollar = 100 cents
-1 Gold = 100 Silver = 10,000 Copper
-thousandSeperator = Seperation between Thousand (here ,)
-decimalSeperator = DecimalSeperator (here .)
-k = kilo(thousand), M = Mega(Million), G = Giga(Billion) ... [should be configurable]
-gQ = gradationQuantity | SI = useSIPrefix | dP = decimalPlaces | uS = useIcon
+1 dollar = 100 cents<br>
+1 Gold = 100 Silver = 10,000 Copper<br>
+thousandSeperator = Seperation between Thousand (here ,)<br>
+decimalSeperator = DecimalSeperator (here .)<br>
+k = kilo(thousand), M = Mega(Million), G = Giga(Billion) ... [should be configurable]<br>
+gQ = gradationQuantity | SI = useSIPrefix | dP = decimalPlaces | uS = useIcon<br>
 F.e.:
 * <b>$1,820</b> (gQ: <b>0</b> | SI: <b>false</b> | dP: <b>0</b> | uS: <b>true</b>)
 * <b>1,820.1$</b> (gQ: <b>0</b> | SI: <b>false</b> | dP: <b>1</b> | uS: <b>true</b>)
