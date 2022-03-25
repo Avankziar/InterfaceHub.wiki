@@ -136,5 +136,5 @@ EconomyCurrency yourcurrency = getCurrency("YourCurrencyName");
 
 # TransactionHandling
 Das [TransactionHandling](https://github.com/Avankziar/InterfaceHub/blob/main/src/main/java/me/avankziar/ifh/spigot/economy/subinterfaces/TransactionHandling.java) ist der Ort, wo die eigentlichen Geschäfte ablaufen.<br>
-Wie bei Vault gibt es das `withdraw` und das `deposit`. Neu dazu gekommen und vorzügig bei einer Transaktion zwischen 2 Accounts zu nutzen ist das `transaction`.
+Wie bei Vault gibt es das `withdraw` und das `deposit`. Neu dazu gekommen und vorzügig zu nutzen bei einer Transaktion zwischen 2 Accounts ist das `transaction`.
 
