@@ -165,12 +165,13 @@ String format(double amount, @Nonnull EconomyCurrency economyCurrency, int grada
 Bei den Methoden ist die Ersten zu nutzen, wenn alle weitern Wert dem Standart überlassen werden.<br>
 Die zwei weitern Methoden erlauben dageben eine sehr genau Definierung der Ausgabe. Im folgenden sind Beispiele der Ausgabe mit den Werten zu sehen:
 
-1 Dollar = 100 Cents
-1 Gold = 100 Silver = 10.000 Copper
-thousandSeperator = Seperation between Thousand (here ,)
-decimalSeperator = Decimalseperator (here .)
-k = kilo(thousand), M = Mega(Million), G = Giga(Billion) ... [should be configurable]
-gQ = gradationQuantity | SI = useSIPrefix | dP = decimalPlaces | uS = useSymbol
+1 Dollar = 100 Cents<br>
+1 Gold = 100 Silver = 10.000 Copper<br>
+thousandSeperator = Seperation between Thousand (here ,)<br>
+decimalSeperator = Decimalseperator (here .)<br>
+k = kilo(thousand), M = Mega(Million), G = Giga(Billion) ... [should be configurable]<br>
+gQ = gradationQuantity | SI = useSIPrefix | dP = decimalPlaces | uS = useSymbol<br>
+
 F.e.: 
 * <b>1,820 $</b>                      (gQ: <b>0</b> | SI: <b>false</b> | dP: <b>0</b> | uS: <b>true</b>)
 * <b>1,820.1 $</b>                    (gQ: <b>0</b> | SI: <b>false</b> | dP: <b>1</b> | uS: <b>true</b>)
