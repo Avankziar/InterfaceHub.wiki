@@ -13,4 +13,7 @@ Comparison (IFH, Vault and more) [[ENG|ENG-Comparison]] [[GER|GER-Comparison]]
 Explanation for
 * Economy [[ENG|ENG-Explanation-for-Economy]] [[GER|GER-Explanation-for-Economy]]<br>
   - AccountHandling [[ENG|ENG-Explanation-for-Economy#accounthandling]] [[GER|GER-Explanation-for-Economy#accounthandling]]<br>
+  - CurrencyHandling [[ENG|ENG-Explanation-for-Economy#currencyhandling]] [[GER|GER-Explanation-for-Economy#currencyhandling]]<br>
+  - TransactionHandling [[ENG|ENG-Explanation-for-Economy#transactionhandling]] [[GER|GER-Explanation-for-Economy#transactionhandling]]<br>
+  - FormatOutput [[ENG|ENG-Explanation-for-Economy#formatoutput]] [[GER|GER-Explanation-for-Economy#formatoutput]]<br>
 * BaseComponentToBungee [[ENG|ENG-Explanation-for-BaseComponentToBungee]] [[GER|GER-Explanation-for-BaseComponentToBungee]]<br>
