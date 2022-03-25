@@ -10,7 +10,8 @@ Das Wirtschaftsystem in IFH (folgend IFHE, InterfaceHub Economy) ist etwas kompl
 * Die letztendliche Ausgabe ist ebenfalls viel besser definierbar. Während bei Vault nur der Wert angegeben werden kann, so ist bei IFHE, wenn man möchte, noch die eigentliche genutze Währung, die Wertgenauigkeit für Dezimalzahlen, welche der Abstufungen man nutzen möchte, ob man SIPrefixe nutzen möchte, ob man anstelle des Namens das Symbol nutzen möchte, sowie der Tausend- und der Dezimalseperator. Für Beispiele siehe [hier](https://github.com/Avankziar/InterfaceHub/blob/main/src/main/java/me/avankziar/ifh/spigot/economy/Economy.java).
 
 # How to Use Economy
-Wir gehen von de Fall aus, dass man die Economy als Verbraucher anwenden möchten.
+Wir gehen von de Fall aus, dass man die Economy als Verbraucher anwenden möchten.<br>
+**Man beachte, dass alle Funktionen natürlich von einem Object kommen, welches das Interface implementiert hat.** Wie man das anstellt kann man [[hier|GER-Interface-Integration#Provider-Spigot]] nachvollziehen
 
 # AccountHandling
 ## Wie bekomme ich einen Account?
@@ -114,8 +115,7 @@ Currency cu = new Currency() //Erstellung einer neuen Währung
 		.setUnique(uniquename) //Einzigartiger Name
 		.setStandartUnitWorth(1.0) //Umtauschwert für andere Währungen. Standart ist 1.0 (Theoretisch nicht benötigt)
 		.setExchangeable(false) //true falls die Währung umtauschbar sein soll. (Theoretisch nicht benötigt)
-		.setTaxationBeforeExchange(false) //Ob bei einer Transaktion von dieser Währung zu einer anderen, diese besteurt sein soll 
-                    //(Theoretisch nicht benötigt)
+		.setTaxationBeforeExchange(false) //Ob bei einer Transaktion von dieser Währung zu einer anderen, diese besteurt sein soll (Theoretisch nicht benötigt)
 		.setCurrencyType(CurrencyType.DIGITAL)) //Der Währungstyp. Zu beachten ist, das momentan nur DIGITAL unterstütz wird.
 		.setCurrencyGradation(cg); //Einsetzung der Abstufungen
 
@@ -136,5 +136,17 @@ EconomyCurrency yourcurrency = getCurrency("YourCurrencyName");
 
 # TransactionHandling
 Das [TransactionHandling](https://github.com/Avankziar/InterfaceHub/blob/main/src/main/java/me/avankziar/ifh/spigot/economy/subinterfaces/TransactionHandling.java) ist der Ort, wo die eigentlichen Geschäfte ablaufen.<br>
-Wie bei Vault gibt es das `withdraw` und das `deposit`. Neu dazu gekommen und vorzügig zu nutzen bei einer Transaktion zwischen 2 Accounts ist das `transaction`.
+Wie bei Vault gibt es das `withdraw` und das `deposit`. Neu dazu gekommen und vorzügig zu nutzen bei einer Transaktion zwischen 2 Accounts ist das `transaction`.<br>
+Bei jeder Aktion dieser Drei, wird immer ein Account und den Betrag vermerkt. Bei der Transaktion wird natürlicherweise noch der Account mitangebeben, wohin das Geld geht.<br>
+Nun hat man durch IFH aber noch folgende Möglichkeiten, die auch kombinierbar sind:
+* Eine Transaktionskategorie sowie ein Transaktionskommentar anhängen. Dies wird als späterer Transaktionshistorie sichtbar.
+* Steuern. Dabei wird die Steuer in Prozent (1.0 für 1% etc.) angegeben. Der `boolean taxAreExclusive` bestimmt, ob auf den Betrag noch die Steuer gerechnet werden (Exklusiv) oder ob es im Betrag enthalten ist (Inklusiv). Der "steuerpflichtige" Teil des Betrages kann dann, wenn vorhanden, auf einen Steueraccount des `withdraw` Accounteigentümers eingezahlt werden.
 
+Somit sieht die vollständige Methode wie folgt aus:
+```
+EconomyAction transaction(Account withdraw, Account deposit, double amount, double taxInPercent, boolean taxAreExclusive, Account taxDepot,
+			OrdererType type, String ordererUUIDOrPluginName, String actionLogCategory, String actionLogComment);
+```
+Als letztens in der Methode verbleibt noch der `OrdererType` und der `String ordererUUIDOrPluginName`. Simpel erklärt handelt es sich um den Initiator oder Auftraggeber der Transaktion. Dort verbleiben 2 Möglichkeiten:
+* `OrdererType.PLAYER`, damit ist ein Spieler gemeint, somit sollte im folgenden String eine UUID angegeben werden.
+* `OrdererType.PLUGIN`, damit ist ein Plugin oder ähnliches gemeint. Bspw. hat ein Guildenplugin die Transaktion wegen eines Guildenbeitrags aufgegeben.
