@@ -2,7 +2,7 @@
 
 Currently provided interface are the following.
 # Bungeecord
-* [Economy](https://github.com/Avankziar/InterfaceHub/blob/main/src/main/java/me/avankziar/ifh/bungee/economy/Economy.java) An economy system. However, this is the bungeecord layer! For the differences between this economy system look [[here|GER-Comparison#economy]]. **Plugins** which have this integrated: AdvancedEconomyPlus(WIP), 
+* [Economy](https://github.com/Avankziar/InterfaceHub/blob/main/src/main/java/me/avankziar/ifh/bungee/economy/Economy.java) An economy system. However, this is the bungeecord layer! For the differences between this economy system look [[here|GER-Comparison#economy]]. **Plugins** which have this integrated: AdvancedEconomyPlus, 
 
 # General
 * ChatEditor](https://github.com/Avankziar/InterfaceHub/blob/main/src/main/java/me/avankziar/ifh/general/chat/ChatEditor.java) to put players on a list who are currently using the chat as input editor. (So you should not write in the normal chat). **Plugins** which have this integrated: SimpleChatChannels, 
@@ -12,7 +12,7 @@ Currently provided interface are the following.
 # Spigot
 * [ActionBarMessageToBungee](https://github.com/Avankziar/InterfaceHub/blob/main/src/main/java/me/avankziar/ifh/spigot/tobungee/displaychatlike/ActionBarMessageToBungee.java) to send player BungeeCord spanning ActionBars. **Plugins** which have this integrated: SimpleChatChannels, 
 * [BaseComponentToBungee](https://github.com/Avankziar/InterfaceHub/blob/main/src/main/java/me/avankziar/interfacehub/spigot/interfaces/BaseComponentToBungee.java) to send player BungeeCord spanning click and hover messages. [[Tutorial|GER-Explanation-for-BaseComponentToBungee]]. **Plugins** which have this integrated: SimpleChatChannels, 
-* [Economy](https://github.com/Avankziar/InterfaceHub/blob/main/src/main/java/me/avankziar/ifh/spigot/economy/Economy.java) An economy system. This is the spigot layer! For the differences between this economy system look [[here|GER-Comparison#economy]]. **Plugins** which have this integrated: AdvancedEconomyPlus(WIP), 
+* [Economy](https://github.com/Avankziar/InterfaceHub/blob/main/src/main/java/me/avankziar/ifh/spigot/economy/Economy.java) An economy system. This is the spigot layer! For the differences between this economy system look [[here|GER-Comparison#economy]]. **Plugins** which have this integrated: AdvancedEconomyPlus, 
 * [MessageToBungee](https://github.com/Avankziar/InterfaceHub/blob/main/src/main/java/me/avankziar/interfacehub/spigot/interfaces/MessageToBungee.java) to send a "normal" message across player bungeecord. **Plugins** which have this integrated: SimpleChatChannels, 
 * StorageSystem](https://github.com/Avankziar/InterfaceHub/blob/main/src/main/java/me/avankziar/ifh/spigot/interfaces/StorageSystem.java), a system designed for AdvancesStoreHouse, transferable to others of course. **Plugins** which have this integrated: AdvancedStoreHouse(WIP),
 * [Teleport](https://github.com/Avankziar/InterfaceHub/blob/main/src/main/java/me/avankziar/ifh/spigot/teleport/Teleport.java), for teleports across the proxy. **Plugins** which have this integrated: BungeeTeleportManager,
