@@ -90,8 +90,8 @@ private void setupIFHConsumer() //Integrationmethode für den Verbraucher
         {
             if(i == 20)
             {
-       	    cancel();
-    	    return;
+       	        cancel();
+    	        return;
     	    }
     	    RegisteredServiceProvider<main.java.me.avankziar.ifh.spigot.economy.Economy> rsp = 
     	                getServer().getServicesManager().getRegistration(Economy.class);
