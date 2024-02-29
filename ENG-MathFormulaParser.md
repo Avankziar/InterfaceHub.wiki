@@ -32,14 +32,14 @@ Possible functions are
 * `tanh` hyperbolic tangent
 
 And finally the possible constants:
-* `pi` [circle number Pi](https://de.wikipedia.org/wiki/Kreiszahl) (3.14159...)
-* `phi` [Golden Ratio](https://de.wikipedia.org/wiki/Goldener_Schnitt) (1.61803398874989484820)
-* `e` [Euler's number](https://de.wikipedia.org/wiki/Euler's_number) (2.718281...)
-* `gamma` [Euler-Mascheroni constant](https://de.wikipedia.org/wiki/Euler-Mascheroni-Konstante) (0.57721566490153286060)
-* `rzetaIII` [Apéry constant](https://de.wikipedia.org/wiki/Ap%C3%A9ry-Konstante) (1.20205690315959428539)
-* `eb` [Erdos-Borwein constant](https://de.wikipedia.org/wiki/Erd%C5%91s-Borwein-constant) (1.60669515241529176378)
-* `µ` [Ramanujan-Soldner constant](https://de.wikipedia.org/wiki/Ramanujan-Soldner-Konstante) (1.45136923488338105028396848589202744949303228364801)
-* `varpi` [Lemniskatische Constant](https://de.wikipedia.org/wiki/Lemniskatische_Konstante) (2.62205755429211981046483958989111941368275495143162)
+* `pi` [circle number Pi](https://en.wikipedia.org/wiki/Pi) (3.14159...)
+* `phi` [Golden Ratio](https://en.wikipedia.org/wiki/Golden_ratio) (1.61803398874989484820)
+* `e` [Euler's number](https://en.wikipedia.org/wiki/E_(mathematical_constant)) (2.718281...)
+* `gamma` [Euler-Mascheroni constant](https://en.wikipedia.org/wiki/Euler%27s_constant) (0.57721566490153286060)
+* `rzetaIII` [Apéry constant](https://en.wikipedia.org/wiki/Ap%C3%A9ry%27s_constant) (1.20205690315959428539)
+* `eb` [Erdos-Borwein constant](https://en.wikipedia.org/wiki/Erd%C5%91s%E2%80%93Borwein_constant) (1.60669515241529176378)
+* `µ` [Ramanujan-Soldner constant](https://en.wikipedia.org/wiki/Ramanujan%E2%80%93Soldner_constant) (1.45136923488338105028396848589202744949303228364801)
+* `varpi` [Lemniskatische Constant](https://en.wikipedia.org/wiki/Lemniscate_constant) (2.62205755429211981046483958989111941368275495143162)
 
 # For users
 In order to write formulas in config files, a complete variation of the above-mentioned operation, functions and constants is now possible, as well as integers (5 or 1889), decimal numbers (8.55 or 0.999684) and parentheses.<br>
