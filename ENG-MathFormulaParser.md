@@ -37,7 +37,7 @@ And finally the possible constants:
 * `e` [Euler's number](https://de.wikipedia.org/wiki/Euler's_number) (2.718281...)
 * `gamma` [Euler-Mascheroni constant](https://de.wikipedia.org/wiki/Euler-Mascheroni-Konstante) (0.57721566490153286060)
 * `rzetaIII` [Apéry constant](https://de.wikipedia.org/wiki/Ap%C3%A9ry-Konstante) (1.20205690315959428539)
-* `eb` [Erdos-Borwein constant](https://de.wikipedia.org/wiki/Erd%C5%91s-Borwein constant) (1.60669515241529176378)
+* `eb` [Erdos-Borwein constant](https://de.wikipedia.org/wiki/Erd%C5%91s-Borwein-constant) (1.60669515241529176378)
 * `µ` [Ramanujan-Soldner constant](https://de.wikipedia.org/wiki/Ramanujan-Soldner-Konstante) (1.45136923488338105028396848589202744949303228364801)
 * `varpi` [Lemniskatische Constant](https://de.wikipedia.org/wiki/Lemniskatische_Konstante) (2.62205755429211981046483958989111941368275495143162)
 
