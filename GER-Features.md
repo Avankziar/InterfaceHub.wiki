@@ -3,7 +3,6 @@
 Von InterfaceHub selbst bereitgestellte Klassen und Methoden:
 * [MatchPrimitiveDataTypes](https://github.com/Avankziar/InterfaceHub/blob/main/src/main/java/me/avankziar/ifh/general/math/MatchPrimitiveDataTypes.java) Methoden um Primitive Datentype aus eine String zu verifizieren.
 * [MathFormulaParser](https://github.com/Avankziar/InterfaceHub/blob/main/src/main/java/me/avankziar/ifh/general/math/MathFormulaParser.java) Einen Parser zum interpretieren von Mathematischen Formeln. Mehr dazu [hier](https://github.com/Avankziar/InterfaceHub/wiki/GER-MathFormulaParser)
-* []()
 
 Momentane bereit gestellte Interface sind folgende.
 # Bungeecord
