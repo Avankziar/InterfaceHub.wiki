@@ -10,27 +10,36 @@ Der MathFormulaParser ermöglich einiges, darunter fallen die mathematischen Ope
 * `%` Modulo 
 
 Mögliche Funktionen sind:
-* Absoluter Wert `abs`
-* Nächst höhere Ganzzahl `ceil`
-* Nächst tiefere Ganzzahl `floor`
-* Nächste Ganzzahl `round`
-* Natürlicher Logarythmus (Basis e) `ln`
-* Dekadischer Logarythmus `log`
-* Durchschnitt der Argumente `average`
-* Summe der Argument `sum`
-* Maximum der Argumente `max`
-* Minimum der Argumente `min`
-* Random Dezimalzahl (Zwischen 0 & 1) `random`
-* Sinus `sin`
-* Cosinus `cos`
-* Tangente `tan`
-* Arc Sinus `asin`
-* Arc Cosinus `acos`
-* Arc Tangente `atan`
-* Hyperbel Sinus `sinh`
-* Hyperbel Cosinus `cosh`
-* Hyperbel Tangente `tanh`
+* `abs` Absoluter Wert 
+* `ceil` Nächst höhere Ganzzahl 
+* `floor` Nächst tiefere Ganzzahl 
+* `round` Nächste Ganzzahl 
+* `ln` Natürlicher Logarythmus (Basis e) 
+* `log` Dekadischer Logarythmus 
+* `average` Durchschnitt der Argumente 
+* `sum` Summe der Argument 
+* `max` Maximum der Argumente 
+* `min` Minimum der Argumente 
+* `random` Random Dezimalzahl (Zwischen 0 & 1) 
+* `sin` Sinus 
+* `cos` Cosinus 
+* `tan` Tangente 
+* `asin` Arc Sinus 
+* `acos` Arc Cosinus 
+* `atan` Arc Tangente 
+* `sinh` Hyperbel Sinus 
+* `cosh` Hyperbel Cosinus 
+* `tanh` Hyperbel Tangente 
 
+Und zuletzt die möglichen Konstanten
+* `pi` [Kreiszahl Pi](https://de.wikipedia.org/wiki/Kreiszahl) (3.14159...)
+* `phi` [Goldener Schnitt](https://de.wikipedia.org/wiki/Goldener_Schnitt) (1.61803398874989484820)
+* `e` [Eulersche Zahl](https://de.wikipedia.org/wiki/Eulersche_Zahl) (2.718281...)
+* `gamma` [Euler-Mascheroni-Konstante](https://de.wikipedia.org/wiki/Euler-Mascheroni-Konstante) (0.57721566490153286060)
+* `rzetaIII` [Apéry-Konstante](https://de.wikipedia.org/wiki/Ap%C3%A9ry-Konstante) (1.20205690315959428539)
+* `eb` [Erdős-Borwein-Konstante](https://de.wikipedia.org/wiki/Erd%C5%91s-Borwein-Konstante) (1.60669515241529176378)
+* `µ` [Ramanujan-Soldner-Konstante](https://de.wikipedia.org/wiki/Ramanujan-Soldner-Konstante) (1.45136923488338105028396848589202744949303228364801)
+* `varpi` [Lemniskatische Konstante](https://de.wikipedia.org/wiki/Lemniskatische_Konstante) (2.62205755429211981046483958989111941368275495143162)
 
 # Für Anwender
 
