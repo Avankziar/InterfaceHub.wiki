@@ -11,6 +11,7 @@ Integration/Installation<br>
 Comparison (IFH, Vault and more) [[ENG|ENG-Comparison]] [[GER|GER-Comparison]]
 
 Explanation for
+* MathFormulaParser [[ENG|ENG-MathFormulaParser]] [[GER|GER-MathFormulaParser]]<br>
 * Economy [[ENG|ENG-Explanation-for-Economy]] [[GER|GER-Explanation-for-Economy]]<br>
   - AccountHandling [[ENG|ENG-Explanation-for-Economy#accounthandling]] [[GER|GER-Explanation-for-Economy#accounthandling]]<br>
   - CurrencyHandling [[ENG|ENG-Explanation-for-Economy#currencyhandling]] [[GER|GER-Explanation-for-Economy#currencyhandling]]<br>
