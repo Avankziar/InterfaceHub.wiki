@@ -5,14 +5,14 @@ Die Ironie ist, als IFH fast vor der Veröffentlichung stand (März 2022), habe 
 
 ||IFH|Treasury|Vault|Erklärung|
 |-----|-----|-----|-----|-----|
-|Adoption|🟠|🔴|🟢|Vault ist schon sehr lange vorhanden und hat vorallem mit dem Economysystem damals den Grundstein der Economykommunikation gelegt. Als Entwickler von IFH, ist dies auch schon in mehreren System von mir selbst verbaut und wird noch weiter ausgebaut.|
+|Adoption|🟡|🔴|🟢|Vault ist schon sehr lange vorhanden und hat vorallem mit dem Economysystem damals den Grundstein der Economykommunikation gelegt. Als Entwickler von IFH, ist dies auch schon in mehreren System von mir selbst verbaut und wird noch weiter ausgebaut.|
 |Dokumentation<br>(Wiki & javadocs)|🟠|🟢|🟡|IFH ist an vielen Stellen noch nicht ausreichend erklärt und dokumentier, doch das soll sich ändern.|
 |Einfachheit in der Nutzung|🟠|🟡|🟢|IFH ist wegen der noch nicht vollständigen Dokumentation, noch nicht so einfach. Während Treasury bzw. Vault besser zu nutzen sind.|
-|Zeit seit der Veröffentlichung|🔴|🔴|🟢|Hier stimme ich mit Treasury Devs überein. Die Zeit hat vorallem der Adoption geholfen. IFH: Ende März 2022, Treasury: Jan 2022|
+|Zeit seit der Veröffentlichung|🟠|🟠|🟢|Hier stimme ich mit Treasury Devs überein. Die Zeit hat vorallem der Adoption geholfen. IFH: Ende März 2022, Treasury: Jan 2022|
 |Stabilität|🟡|❓|🟡|IFH hat schon einige Interne Hürdenläufe genommen und soweit ist keine wacklige Situation aufgekommen.|
 |Multi-platform|🟡|🟢|🔴|Treasury soll Plattformunabhängig sein(Steht noch für mich aus.) IFH wird nur Bungeecord und Spigot unterstützen, was aber schon ein bedeutender Vorteil gegenüber Vault ist.|
 |Qualität Support|🟢|🟢|🔴|Treasury und IFH haben beide einen Discord. Vault hat nur einen sehr rudimentären Email Support.|
-|Concurrency|🔴|🟢|🔴|IFH sowie Vault haben beide kein Asynchrones Verhalten. (Ich selbst habe noch nicht genug Wissen erlangt um das vollständig und passabel umzusetzen. Jedoch habe ich mein EconomyPlugin AEP asynchron geschrieben (zumindest etwas^^)|
+|Concurrency|🔴|🟢|🔴|IFH sowie Vault haben beide kein Asynchrones Verhalten. (Die Asynchronität liegt bei sowas fast immer auch beim Anwender.)|
 |Wille zur Änderung|🟢|🟢|🔴|Genau wie Treasury, wird IFH seinen Code soweit es geht aktuell halten, anderes wie Vault, dass seit etwa 7 Jahren keine großen Änderungen gemacht hat.|
 |Non-Bloated APIs|🟡|🟢|🟢|Da IFH Absicht scheinbar etwas weiter als Treasury und viel weiter als Vault geht, ist dies nur normal, dass man Dinge hat, die man für spezielle Plugins nicht braucht.|
 |Adaption von UUIDs|🟢|🟢|🟠|Anders als Vault, welcher OfflinePlayer Object nutzt, nutzt IFH auch UUIDs.|
