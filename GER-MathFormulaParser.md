@@ -2,12 +2,13 @@ Das Interface [MathFormulaParser](https://github.com/Avankziar/InterfaceHub/blob
 
 # Die Formel
 Der MathFormulaParser ermöglich einiges, darunter fallen die mathematischen Operation:
-* Addition `+`
-* Subtraktion `-`
-* Multiplikation `*`
-* Division `/`
-* Exponente `^`
-* Modulo `%`
+* `+` Addition
+* `-` Subtraktion 
+* `*` Multiplikation 
+* `/` Division 
+* `^` Exponente 
+* `%` Modulo 
+
 Mögliche Funktionen sind:
 * Absoluter Wert `abs`
 * Nächst höhere Ganzzahl `ceil`
