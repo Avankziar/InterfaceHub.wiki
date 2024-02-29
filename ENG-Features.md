@@ -2,7 +2,7 @@
 
 Classes and methods provided by InterfaceHub itself:
 * [MatchPrimitiveDataTypes](https://github.com/Avankziar/InterfaceHub/blob/main/src/main/java/me/avankziar/ifh/general/math/MatchPrimitiveDataTypes.java) Methods to verify primitive data types from a string .
-* [MathFormulaParser](https://github.com/Avankziar/InterfaceHub/blob/main/src/main/java/me/avankziar/ifh/general/math/MathFormulaParser.java) A parser for interpreting mathematical formulas. More about this [here](https://github.com/Avankziar/InterfaceHub/wiki/GER-MathFormulaParser)
+* [MathFormulaParser](https://github.com/Avankziar/InterfaceHub/blob/main/src/main/java/me/avankziar/ifh/general/math/MathFormulaParser.java) A parser for interpreting mathematical formulas. More about this [here](https://github.com/Avankziar/InterfaceHub/wiki/ENG-MathFormulaParser)
 
 Current interfaces provided are as follows.
 # Bungee cord
