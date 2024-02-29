@@ -31,7 +31,7 @@ Mögliche Funktionen sind:
 * `cosh` Hyperbel Cosinus 
 * `tanh` Hyperbel Tangente 
 
-Und zuletzt die möglichen Konstanten
+Und zuletzt die möglichen Konstanten:
 * `pi` [Kreiszahl Pi](https://de.wikipedia.org/wiki/Kreiszahl) (3.14159...)
 * `phi` [Goldener Schnitt](https://de.wikipedia.org/wiki/Goldener_Schnitt) (1.61803398874989484820)
 * `e` [Eulersche Zahl](https://de.wikipedia.org/wiki/Eulersche_Zahl) (2.718281...)
@@ -42,7 +42,11 @@ Und zuletzt die möglichen Konstanten
 * `varpi` [Lemniskatische Konstante](https://de.wikipedia.org/wiki/Lemniskatische_Konstante) (2.62205755429211981046483958989111941368275495143162)
 
 # Für Anwender
+Um nun Formel in Config Datein zu schreiben, so ist nun eine Komplette Variation der Oben genannten Operation, Funktionen und Konstanten möglich, sowie Ganzzahlen (5 oder 1889), Dezimalzahlen (8.55 oder 0.999684) und Klammern.<br>
+Zu beachten, dass bei einer Dezimalzahl das Trennzeichen ein Punkt `.` ist. Sowie bei Funktionen Klammer zu nutzen.
 
+Manche Formeln mancher Pluging erlauben zusätzliche nicht native Replacer.<br>
+Dass können beispielsweise die Onlinespieleranzahl sein, oder das Geld auf dem Konto etc. So etwas sollte aber vom Pluginersteller auch extra erwähnt sein.
 
 # Für Entwickler
 Um Mathematische Formeln zu interpretieren, wird diese Formel als _String_ benötig.<br>
