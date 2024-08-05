@@ -127,7 +127,7 @@ public void onEnable()
 
 private boolean setupIFH()
 {
-    InterfaceHub ifh = InterfaceHub.plugin;
+    IFH ifh = IFH.plugin;
     if(ifh == null) 
     {
 	log.severe("IFH is not set in the Plugin " + pluginName + "! Disable plugin!");
@@ -172,7 +172,7 @@ private ScheduledTask runIFHConsumer;
 	
 private void setupIFHConsumer()
 {
-    InterfaceHub ifh = InterfaceHub.plugin;
+    IFH ifh = IFH.plugin;
     if(ifh == null) 
     {
 	log.severe("IFH is not set in the Plugin " + pluginName + "! Disable plugin!");
