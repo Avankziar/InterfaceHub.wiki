@@ -1,11 +1,12 @@
 Da die Integration jedes Interfaces verschieden und doch immer gleich ist, folgt hier die Erklärung wie man dies bewerkstelligt.
 Dazu sei noch gesagt, IFH ermöglich neben der normalen Spigot (Und deren Forks[Paper, etc.]) Integration auch die Bungeecord (Und deren Forks[Waterfall etc.] Seite. Dort ist die Integration jedoch etwas anders. Mehr dazu unten. Um zu erkennen, welches Interface für welche Ebene der Server gedacht ist, sieht man an dem Packagenamen.
-* *main.java.me.avankziar.ifh.**spigot**.economy.Economy.class* ist bspw. die Spigot Integration für die Economy.
-* *main.java.me.avankziar.ifh.**bungee**.economy.Economy.class* ist dagegen die Bungeecord Integration für die Economy.
+* *me.avankziar.ifh.**spigot**.economy.Economy.class* ist bspw. die Spigot Integration für die Economy.
+* *me.avankziar.ifh.**bungee**.economy.Economy.class* ist dagegen die Bungeecord Integration für die Economy.
+* *me.avankziar.ifh.**velocity**.economy.Economy.class* ist dagegen die Velocity Integration für die Economy.
 
-Warum man diese Unterschiede macht, hat mit Ebenen, Spigot und Bungeecord, selbst zu tun. Ein simples Beispiel ist der Spieler an sich. Auf Spigot ist das der *Player*, während es auf Bungeecord es der *ProxiedPlayer* ist. Diese Unterschiede sorgen für diese Unterteilung.<br>
+Warum man diese Unterschiede macht, hat mit Ebenen, Spigot und Bungeecord und Velocity, selbst zu tun. Ein simples Beispiel ist der Spieler an sich. Auf Spigot ist das der *Player*, während es auf Bungeecord es der *ProxiedPlayer* ist. Diese Unterschiede sorgen für diese Unterteilung.<br>
 Es gibt aber auch den Fall, dass es für Beide Ebenen in Ordung ist, es zu implementieren. Dies ist bspw.
-* *main.java.me.avankziar.ifh.**general**.economy.account.AccountType.class* ist bspw. eine Enumklasse. Es wird aber deswegen in beiden Economy Ebenen gebraucht, da es zu keinen Komplikationen führt.
+* *me.avankziar.ifh.**general**.economy.account.AccountType.class* ist bspw. eine Enumklasse. Es wird aber deswegen in beiden Economy Ebenen gebraucht, da es zu keinen Komplikationen führt.
 
 # Provider (Spigot)
 Der Provider, ist der eigentliche *zur Verfügung* stellende, also das Plugin, welches bspw. den Teleport über Server für alle anderen Plugins durchführt.<br>
@@ -34,7 +35,7 @@ private void setupIFHProvider() //Die Integrationmethode, damit können alle Plu
     }
     economyProvider = new EconomyProvider(plugin);
     plugin.getServer().getServicesManager().register(
-    main.java.me.avankziar.ifh.spigot.economy.Economy.class, // < Der Klue ist, wenn Ihr andere Interfaces integrieren möchtet, muss dieser Pfad
+    me.avankziar.ifh.spigot.economy.Economy.class, // < Der Klue ist, wenn Ihr andere Interfaces integrieren möchtet, muss dieser Pfad
                                                                // geändert werden.
     economyProvider,
     this,
@@ -45,7 +46,7 @@ private void setupIFHProvider() //Die Integrationmethode, damit können alle Plu
 //---------------------------------------------------
 //Hier die neue Klasse, wo alle Methoden stattfinden
 
-import main.java.me.avankziar.ifh.spigot.economy.Economy;
+import me.avankziar.ifh.spigot.economy.Economy;
 
 public class EconomyProvider implements Economy
 {
@@ -93,7 +94,7 @@ private void setupIFHConsumer() //Integrationmethode für den Verbraucher
        	        cancel();
     	        return;
     	    }
-    	    RegisteredServiceProvider<main.java.me.avankziar.ifh.spigot.economy.Economy> rsp = 
+    	    RegisteredServiceProvider<me.avankziar.ifh.spigot.economy.Economy> rsp = 
     	                getServer().getServicesManager().getRegistration(Economy.class);
     	    if (rsp == null) 
     	    {
@@ -115,7 +116,7 @@ Das Problem bei Bungeecord ist, dass es den Vorgang von der Spigot-Ebene nicht n
 
 ```
 //Die Mainklasse
-import main.java.me.avankziar.ifh.bungee.plugin.ServicePriority;
+import me.avankziar.ifh.bungee.plugin.ServicePriority;
 
 private EconomyApi economyProvider; //Eure Variable
 
@@ -135,7 +136,7 @@ private boolean setupIFH()
     }
     economyProvider = new EconomyApi(plugin);
     ifh.getServicesManager().register(
-        main.java.me.avankziar.ifh.bungee.economy.Economy.class,
+        me.avankziar.ifh.bungee.economy.Economy.class,
         economyProvider,
         this,
         ServicePriority.Normal);
@@ -161,10 +162,10 @@ Wie ihr seht, ist das eigentlich nicht viel anderes als wie auf der Spigot-Ebene
 
 # Consumer (Bungeecord)
 ```
-import main.java.me.avankziar.ifh.bungee.InterfaceHub;
-import main.java.me.avankziar.ifh.bungee.economy.Economy;
-import main.java.me.avankziar.ifh.bungee.plugin.RegisteredServiceProvider;
-import main.java.me.avankziar.ifh.bungee.plugin.ServicePriority;
+import me.avankziar.ifh.bungee.IFH;
+import me.avankziar.ifh.bungee.economy.Economy;
+import me.avankziar.ifh.bungee.plugin.RegisteredServiceProvider;
+import me.avankziar.ifh.bungee.plugin.ServicePriority;
 
 private Economy economyConsumer;
 private ScheduledTask runIFHConsumer;
@@ -190,7 +191,7 @@ private void setupIFHConsumer()
 			return;
 	    }
 	    RegisteredServiceProvider<Economy> rsp = ifh.getServicesManager().getRegistration(
-                           		 main.java.me.avankziar.ifh.bungee.economy.Economy.class);
+                           		 me.avankziar.ifh.bungee.economy.Economy.class);
 	    if(rsp == null) 
 	    {
 	    	i++;
@@ -205,3 +206,101 @@ private void setupIFHConsumer()
 ```
 
 Auch hier, das ist schon ähnlich, aber doch verschieden. Der Import ist anderes, sowie der Runnable, denn auf dem Bungeecord ist das alles etwas anders.
+
+# Provider (Velocity)
+Das Problem bei Velocity ist wie dass auf Bungeecord, dass es den Vorgang von der Spigot-Ebene nicht nutzen kann, weil das alles Bukkit-Klassen und Evente sind. IFH hat sich dort auch Abhilfe geschafft, indem es den ganzen Kram auf die Velocity-Ebene zu Verfügung stellt.
+
+```
+import me.avankziar.ifh.velocity.IFH;
+import me.avankziar.ifh.velocity.economy.Economy;
+import me.avankziar.ifh.velocity.plugin.RegisteredServiceProvider;
+import me.avankziar.ifh.velocity.plugin.ServicePriority;
+
+private IFHEcoProvider economyProvider; //Eure Variable
+
+public void onEnable() 
+{
+    setupIFHProvider();
+}
+
+private boolean setupIFH()
+{
+    Optional<PluginContainer> ifhp = getServer().getPluginManager().getPlugin("interfacehub");
+    Optional<PluginContainer> plugin = getServer().getPluginManager().getPlugin(pluginname.toLowerCase());
+    if (ifhp.isEmpty()) 
+    {
+        logger.info(pluginname + " dont find InterfaceHub!");
+        return;
+    }
+        me.avankziar.ifh.velocity.IFH ifh = IFH.getPlugin();
+        try
+        {
+    	    IFHEcoProvider cp = new IFHEcoProvider(getPlugin());
+            ifh.getServicesManager().register(
+             		me.avankziar.ifh.velocity.economy.Economy.class,
+             		cp, plugin.get(), ServicePriority.Normal);
+            logger.info(pluginname + " detected InterfaceHub >>> Economy.class is provided!");
+    		
+        } catch(NoClassDefFoundError e) {}
+}
+
+//--------------------------------
+//Hier die Integrationklasse
+
+import me.avankziar.ifh.velocity.economy.Economy;
+
+public class IFHEcoProvider implements Economy
+{
+    public IFHEcoProvider()
+    {
+        //Die Initiirungsmethode der Klasse
+    }
+
+    //Hier kommen alle Methoden dieser Interface namens Economy 
+}
+```
+
+# Consumer (Velocity)
+```
+import me.avankziar.ifh.velocity.IFH;
+import me.avankziar.ifh.velocity.economy.Economy;
+import me.avankziar.ifh.velocity.plugin.RegisteredServiceProvider;
+import me.avankziar.ifh.velocity.plugin.ServicePriority;
+
+private Economy economyConsumer;
+	
+private void setupIFHConsumer()
+{
+		Optional<PluginContainer> ifhp = plugin.getServer().getPluginManager().getPlugin("interfacehub");
+        if (ifhp.isEmpty()) 
+        {
+        	logger.info(pluginName + " dont find InterfaceHub!");
+            return;
+        }
+        me.avankziar.ifh.velocity.IFH ifh = IFH.getPlugin();
+        plugin.getServer().getScheduler().buildTask(plugin, (task) ->
+	{
+		try
+		{
+			RegisteredServiceProvider<PlayerTimes> rsp = ifh
+		        	.getServicesManager()
+		        	.getRegistration(PlayerTimes.class);
+		if (rsp == null) 
+		{
+		        //log.info(pluginName + " detected InterfaceHub >>> Chat.class Provider is missing! Failing hooking!");
+		        return;
+		}
+		        playerTimesConsumer = rsp.getProvider();
+		        if(playerTimesConsumer != null)
+		{
+		    	logger.info(pluginName + " detected InterfaceHub >>> PlayerTimes.class is consumed!");
+		    	task.cancel();
+		}
+		} catch(NoClassDefFoundError e)
+		{
+			task.cancel();
+		}
+	}).delay(15L*1000, TimeUnit.MILLISECONDS).repeat(25L, TimeUnit.MILLISECONDS).schedule();
+        return;
+}
+```
