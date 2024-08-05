@@ -206,3 +206,101 @@ private void setupIFHConsumer()
 ```
 
 Again, this is already similar, but different. The import is different, as well as the runnable, because on the bungeecord it's all a bit different.
+
+# Provider (Velocity)
+The problem with Velocity, as with Bungeecord, is that it cannot use the process from the spigot level because these are all Bukkit classes and events. IFH has also remedied this by making all the stuff available on the Velocity level.
+
+```
+import me.avankziar.ifh.velocity.IFH;
+import me.avankziar.ifh.velocity.economy.Economy;
+import me.avankziar.ifh.velocity.plugin.RegisteredServiceProvider;
+import me.avankziar.ifh.velocity.plugin.ServicePriority;
+
+private IFHEcoProvider economyProvider; //Your variable
+
+public void onEnable() 
+{
+    setupIFHProvider();
+}
+
+private boolean setupIFH()
+{
+    Optional<PluginContainer> ifhp = getServer().getPluginManager().getPlugin("interfacehub");
+    Optional<PluginContainer> plugin = getServer().getPluginManager().getPlugin(pluginname.toLowerCase());
+    if (ifhp.isEmpty()) 
+    {
+        logger.info(pluginname + " dont find InterfaceHub!");
+        return;
+    }
+        me.avankziar.ifh.velocity.IFH ifh = IFH.getPlugin();
+        try
+        {
+    	    IFHEcoProvider cp = new IFHEcoProvider(getPlugin());
+            ifh.getServicesManager().register(
+             		me.avankziar.ifh.velocity.economy.Economy.class,
+             		cp, plugin.get(), ServicePriority.Normal);
+            logger.info(pluginname + " detected InterfaceHub >>> Economy.class is provided!");
+    		
+        } catch(NoClassDefFoundError e) {}
+}
+
+//--------------------------------
+//Here the integration class
+
+import me.avankziar.ifh.velocity.economy.Economy;
+
+public class IFHEcoProvider implements Economy
+{
+    public IFHEcoProvider()
+    {
+        //Die Initiirungsmethode der Klasse
+    }
+
+    //Here are all the methods of this interface called Economy 
+}
+```
+
+# Consumer (Velocity)
+```
+import me.avankziar.ifh.velocity.IFH;
+import me.avankziar.ifh.velocity.economy.Economy;
+import me.avankziar.ifh.velocity.plugin.RegisteredServiceProvider;
+import me.avankziar.ifh.velocity.plugin.ServicePriority;
+
+private Economy economyConsumer;
+	
+private void setupIFHConsumer()
+{
+	Optional<PluginContainer> ifhp = plugin.getServer().getPluginManager().getPlugin("interfacehub");
+        if (ifhp.isEmpty()) 
+        {
+        	logger.info(pluginName + " dont find InterfaceHub!");
+            return;
+        }
+        me.avankziar.ifh.velocity.IFH ifh = IFH.getPlugin();
+        plugin.getServer().getScheduler().buildTask(plugin, (task) ->
+	{
+		try
+		{
+			RegisteredServiceProvider<PlayerTimes> rsp = ifh
+		        	.getServicesManager()
+		        	.getRegistration(PlayerTimes.class);
+		if (rsp == null) 
+		{
+		        //log.info(pluginName + " detected InterfaceHub >>> Chat.class Provider is missing! Failing hooking!");
+		        return;
+		}
+		        playerTimesConsumer = rsp.getProvider();
+		        if(playerTimesConsumer != null)
+		{
+		    	logger.info(pluginName + " detected InterfaceHub >>> PlayerTimes.class is consumed!");
+		    	task.cancel();
+		}
+		} catch(NoClassDefFoundError e)
+		{
+			task.cancel();
+		}
+	}).delay(15L*1000, TimeUnit.MILLISECONDS).repeat(25L, TimeUnit.MILLISECONDS).schedule();
+        return;
+}
+```
