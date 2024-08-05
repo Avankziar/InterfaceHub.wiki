@@ -1,11 +1,12 @@
 Since the integration of each interface is different and yet always the same, here is the explanation of how to do it.
 In addition to the normal Spigot (and its forks [Paper, etc.]) integration, IFH also allows the Bungeecord (and its forks [Waterfall, etc.]) side. But there the integration is a bit different. More about this below. To recognize which interface is meant for which level of the server, you can see from the package name.
-* *main.java.me.avankziar.ifh.**spigot**.economy.class* is for example the Spigot integration for the Economy.
-* *main.java.me.avankziar.ifh.**bungee**.economy.Economy.class* is the bungee cord integration for the economy.
+* *me.avankziar.ifh.**spigot**.economy.class* is for example the Spigot integration for the Economy.
+* *me.avankziar.ifh.**bungee**.economy.Economy.class* is the bungee cord integration for the economy.
+* *me.avankziar.ifh.**velocity**.economy.Economy.class* is the velocity integration for the economy.
 
 Why you make these differences has to do with layers, spigot and bungeecord, themselves. A simple example is the player itself. On Spigot it is the *Player*, while on Bungeecord it is the *ProxiedPlayer*. These differences make for this subdivision.<br>
 However, there is also the case that it is okay for both levels to implement it. This is for example.
-* *main.java.me.avankziar.ifh.**general**.economy.account.AccountType.class* is for example an enum class. But it is needed in both economy levels because it does not lead to any complications.
+* *me.avankziar.ifh.**general**.economy.account.AccountType.class* is for example an enum class. But it is needed in both economy levels because it does not lead to any complications.
 
 # Provider (Spigot)
 The provider, is the actual *provider*, i.e. the plugin, which for example performs the teleport via server for all other plugins.
@@ -34,7 +35,7 @@ private void setupIFHProvider() //The integration method, so that all plugin can
     }
     economyProvider = new EconomyProvider(plugin);
     plugin.getServer().getServicesManager().register(
-    main.java.me.avankziar.ifh.spigot.economy.Economy.class, // < The klue is, if you want to integrate other interfaces, this path needs to be
+    me.avankziar.ifh.spigot.economy.Economy.class, // < The klue is, if you want to integrate other interfaces, this path needs to be
                                                                // be changed.
     economyProvider,
     this,
@@ -45,7 +46,7 @@ private void setupIFHProvider() //The integration method, so that all plugin can
 //---------------------------------------------------
 //Here is the new class where all methods take place
 
-import main.java.me.avankziar.ifh.spigot.economy.Economy;
+import me.avankziar.ifh.spigot.economy.Economy;
 
 public class EconomyProvider implements Economy
 {
@@ -93,7 +94,7 @@ private void setupIFHConsumer() //Integration method for consumer
        	    cancel();
     	    return;
     	    }
-    	    RegisteredServiceProvider<main.java.me.avankziar.ifh.spigot.economy.Economy> rsp =. 
+    	    RegisteredServiceProvider<me.avankziar.ifh.spigot.economy.Economy> rsp =. 
     	                getServer().getServicesManager().getRegistration(Economy.class);
     	    if (rsp == null) 
     	    {
@@ -115,7 +116,7 @@ The problem with Bungeecord is that it can't use the process from the spigot lay
 
 ```
 //The main class
-import main.java.me.avankziar.ifh.bungee.plugin.ServicePriority;
+import me.avankziar.ifh.bungee.plugin.ServicePriority;
 
 private EconomyApi economyProvider; //your variable
 
@@ -126,7 +127,7 @@ public void onEnable()
 
 private boolean setupIFH()
 {
-    InterfaceHub ifh = InterfaceHub.plugin;
+    IFH ifh = IFH.plugin;
     if(ifh == null) 
     {
 	log.severe("IFH is not set in the Plugin " + pluginName + "! Disable plugin!");
@@ -135,7 +136,7 @@ private boolean setupIFH()
     }
     economyProvider = new EconomyApi(plugin);
     ifh.getServicesManager().register(
-        main.java.me.avankziar.ifh.bungee.economy.Economy.class,
+        me.avankziar.ifh.bungee.economy.Economy.class,
         economyProvider,
         this,
         ServicePriority.Normal);
@@ -161,17 +162,17 @@ As you can see, this is actually not much different than how it is at the spigot
 
 # Consumer (Bungeecord)
 ```
-import main.java.me.avankziar.ifh.bungee.InterfaceHub;
-import main.java.me.avankziar.ifh.bungee.economy.Economy;
-import main.java.me.avankziar.ifh.bungee.plugin.RegisteredServiceProvider;
-import main.java.me.avankziar.ifh.bungee.plugin.ServicePriority;
+import me.avankziar.ifh.bungee.IFH;
+import me.avankziar.ifh.bungee.economy.Economy;
+import me.avankziar.ifh.bungee.plugin.RegisteredServiceProvider;
+import me.avankziar.ifh.bungee.plugin.ServicePriority;
 
 private Economy economyConsumer;
 private ScheduledTask runIFHConsumer;
 	
 private void setupIFHConsumer()
 {
-    InterfaceHub ifh = InterfaceHub.plugin;
+    IFH ifh = IFH.plugin;
     if(ifh == null) 
     {
 	log.severe("IFH is not set in the Plugin " + pluginName + "! Disable plugin!");
@@ -190,7 +191,7 @@ private void setupIFHConsumer()
 			return;
 	    }
 	    RegisteredServiceProvider<Economy> rsp = ifh.getServicesManager().getRegistration(
-                           		 main.java.me.avankziar.ifh.bungee.economy.Economy.class);
+                           		 me.avankziar.ifh.bungee.economy.Economy.class);
 	    if(rsp == null) 
 	    {
 	    	i++;
