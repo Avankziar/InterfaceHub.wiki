@@ -2,11 +2,13 @@ Home [[ENG|ENG-Home]] [[GER|GER-Home]]<br>
 * Feature [[ENG|ENG-Features]] [[GER|GER-Features]]
 * Future Feature [[ENG|ENG-Home#future-features]] [[GER|GER-Home#future-features]]
 
-Integration/Installation<br>
+Integration/Installation [[ENG|ENG-Interface-Integration]] [[GER|GER-Interface-Integration]]<br>
 * Provider **Spigot** [[ENG|ENG-Interface-Integration#Provider-Spigot]] [[GER|GER-Interface-Integration#Provider-Spigot]]<br>
 * Consumer **Spigot** [[ENG|ENG-Interface-Integration#Consumer-Spigot]] [[GER|GER-Interface-Integration#Consumer-Spigot]]<br>
 * Provider *Bungee* [[ENG|ENG-Interface-Integration#Provider-Bungeecord]] [[GER|GER-Interface-Integration#Provider-Bungeecord]]<br>
 * Consumer *Bungee* [[ENG|ENG-Interface-Integration#Consumer-Bungeecord]] [[GER|GER-Interface-Integration#Consumer-Bungeecord]]<br>
+* Provider *Velocity* [[ENG|ENG-Interface-Integration#Provider-Velocity]] [[GER|GER-Interface-Integration#Provider-Velocity]]<br>
+* Consumer *Velocity* [[ENG|ENG-Interface-Integration#Consumer-Velocity]] [[GER|GER-Interface-Integration#Consumer-Velocity]]<br>
 
 Comparison (IFH, Vault and more) [[ENG|ENG-Comparison]] [[GER|GER-Comparison]]
 
